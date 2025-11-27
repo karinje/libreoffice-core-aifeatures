@@ -103,15 +103,11 @@ graph TB
     Writer --> OfficeCfg
     Calc --> OfficeCfg
     CUI --> OfficeCfg
-    Svx --> VCL
-    Svl --> VCL
-    Editeng --> VCL
     CUI --> VCL
-    VCL --> VCL_GTK
-    VCL --> VCL_OSX
-    VCL --> VCL_WIN
+    Svx --> VCL
+    Editeng --> VCL
     VCL --> SAL
-    VCL --> Tools
+    SAL --> Tools
 ```
 
 ### Modules We Modified
