@@ -72,6 +72,11 @@ graph TB
         Svx[svx/ Drawing Model, Dialogs]
         Svl[svl/ Shared Utilities]
         Editeng[editeng/ Text Editing Engine]
+        CUI[cui/ Common UI Dialogs]
+    end
+    
+    subgraph "Configuration"
+        OfficeCfg[officecfg/ Configuration Schemas]
     end
     
     subgraph "VCL - Visual Class Library"
@@ -93,9 +98,15 @@ graph TB
     Framework --> Svx
     Framework --> Svl
     Framework --> Editeng
+    Writer --> CUI
+    Calc --> CUI
+    Writer --> OfficeCfg
+    Calc --> OfficeCfg
+    CUI --> OfficeCfg
     Svx --> VCL
     Svl --> VCL
     Editeng --> VCL
+    CUI --> VCL
     VCL --> VCL_GTK
     VCL --> VCL_OSX
     VCL --> VCL_WIN
